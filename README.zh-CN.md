@@ -55,7 +55,15 @@ npm run typecheck
 npm run build
 ```
 
-发布后可通过 `npm install board-agnostic` 安装。
+可从 GitHub 安装：`npm install github:qalvinahmad/board-agnostic`。
+
+无需开发板即可试用，运行门磁报警示例：
+
+```sh
+npm run example
+```
+
+![门磁报警示例的输出](https://raw.githubusercontent.com/qalvinahmad/board-agnostic/main/screenshots/example.png)
 
 ## 使用示例
 

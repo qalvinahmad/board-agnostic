@@ -55,7 +55,15 @@ npm run typecheck
 npm run build
 ```
 
-公開後は `npm install board-agnostic` でインストールできます。
+GitHub からは `npm install github:qalvinahmad/board-agnostic` でインストールできます。
+
+ボードなしで動作を確認するには、ドアアラームの例を実行します。
+
+```sh
+npm run example
+```
+
+![ドアアラームの例の出力](https://raw.githubusercontent.com/qalvinahmad/board-agnostic/main/screenshots/example.png)
 
 ## 使用例
 

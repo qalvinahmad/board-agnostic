@@ -55,7 +55,15 @@ npm run typecheck
 npm run build
 ```
 
-Setelah diterbitkan, paket dapat dipasang dengan `npm install board-agnostic`.
+Pasang dari GitHub dengan `npm install github:qalvinahmad/board-agnostic`.
+
+Untuk mencobanya tanpa papan, jalankan contoh alarm pintu:
+
+```sh
+npm run example
+```
+
+![Keluaran contoh alarm pintu](https://raw.githubusercontent.com/qalvinahmad/board-agnostic/main/screenshots/example.png)
 
 ## Contoh penggunaan
 

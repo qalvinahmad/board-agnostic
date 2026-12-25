@@ -55,7 +55,15 @@ npm run typecheck
 npm run build
 ```
 
-Once published, installation will be available with `npm install board-agnostic`.
+Install it from GitHub with `npm install github:qalvinahmad/board-agnostic`.
+
+To see it work without a board, run the door alarm example:
+
+```sh
+npm run example
+```
+
+![Output of the door alarm example](https://raw.githubusercontent.com/qalvinahmad/board-agnostic/main/screenshots/example.png)
 
 ## Usage
 
