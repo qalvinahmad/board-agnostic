@@ -1,3 +1,5 @@
+<p align="center"><img src="screenshots/logo.png" width="96" alt="Board Agnostic icon" /></p>
+
 # board-agnostic
 
 **English** · [Bahasa Indonesia](README.id.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
@@ -172,6 +174,15 @@ The package currently provides ESM imports only; CommonJS `require()` is not sup
 - [ ] Specify a versioned firmware bridge for microcontrollers.
 - [ ] Publish setup guides and a tested compatibility matrix.
 - [ ] Explore I²C, PWM, and interrupt support.
+
+## Tech stack
+
+TypeScript · Node.js
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
 
 ## Contributing
 
